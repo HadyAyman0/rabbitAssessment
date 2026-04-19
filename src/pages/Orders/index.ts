@@ -1,1 +1,1 @@
-export { getOrders } from "./ordersService";
+export { OrdersPage } from "./OrdersPage";

@@ -1,11 +1,9 @@
-import "./App.css";
+import { MainLayout } from "./Layout/MainLayout";
 
-function App() {
+export default function App() {
   return (
     <>
-      <h1 className="text-red-500 text-5xl">Hady Ayman Test</h1>
+      <MainLayout />
     </>
   );
 }
-
-export default App;
